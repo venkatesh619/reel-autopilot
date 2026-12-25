@@ -1,9 +1,10 @@
 """Publish one Reel through the official Instagram API (Instagram Login), with the AI label switched on.
+Works with the Unified Login (system-user token, graph.facebook.com).
 Usage: publish.py --video-url URL --caption-file FILE [--result out.json] [--dry-run]
-env: IG_USER_ID, IG_ACCESS_TOKEN, optional IG_API_VERSION (e.g. v23.0), IG_GRAPH_BASE (for tests)
+env: IG_USER_ID, IG_ACCESS_TOKEN, optional IG_API_VERSION (default v27.0), IG_APP_SECRET (only if Meta demands appsecret_proof), IG_GRAPH_BASE (tests)
 Never retries media_publish on its own: a retry after an unclear failure could double-post.
 """
-import os, sys, json, time, argparse, requests
+import os, sys, json, time, argparse, hmac, hashlib, requests
 ap = argparse.ArgumentParser()
 ap.add_argument("--video-url", required=True); ap.add_argument("--caption-file", required=True)
 ap.add_argument("--result", default="publish_result.json"); ap.add_argument("--dry-run", action="store_true")
@@ -11,12 +12,15 @@ ap.add_argument("--poll-seconds", type=int, default=30); ap.add_argument("--max-
 a = ap.parse_args()
 uid, tok = os.environ.get("IG_USER_ID", "").strip(), os.environ.get("IG_ACCESS_TOKEN", "").strip()
 ver = os.environ.get("IG_API_VERSION", "").strip()
-base = os.environ.get("IG_GRAPH_BASE") or ("https://graph.instagram.com" + (("/" + ver) if ver else ""))
+# New Meta apps use "Unified Login": system-user token, graph.facebook.com. Override with IG_GRAPH_BASE if ever needed.
+base = os.environ.get("IG_GRAPH_BASE") or ("https://graph.facebook.com/" + (ver or "v27.0"))
+secret = os.environ.get("IG_APP_SECRET", "").strip()
 caption = open(a.caption_file, encoding="utf-8").read().strip()
 if not uid or not tok: sys.exit("IG_USER_ID / IG_ACCESS_TOKEN secrets are missing.")
 
 def call(method, path, **data):
     data = dict(data); data["access_token"] = tok
+    if secret: data["appsecret_proof"] = hmac.new(secret.encode(), tok.encode(), hashlib.sha256).hexdigest()
     r = requests.request(method, f"{base}/{path}", data=data if method == "POST" else None,
                          params=None if method == "POST" else data, timeout=120)
     try: j = r.json()
@@ -29,7 +33,7 @@ def call(method, path, **data):
         sys.exit(msg)
     return j
 
-me = call("GET", "me", fields="user_id,username")
+me = call("GET", uid, fields="username")
 print("Token OK for account:", me.get("username"))
 # the video must be reachable by Instagram's servers
 ok = False
