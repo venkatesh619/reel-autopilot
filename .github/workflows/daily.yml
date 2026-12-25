@@ -1,0 +1,165 @@
+name: Make and post a reel
+
+on:
+  schedule:
+    - cron: "20 14 * * *"      # 14:20 UTC = about 7:50 pm IST; the post lands a few minutes later
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Test everything except the final post (nothing is published or marked)"
+        type: boolean
+        default: false
+      post_now:
+        description: "Publish even if AUTO_POST is not switched on"
+        type: boolean
+        default: false
+
+concurrency:
+  group: autopilot
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_API_VERSION: ${{ vars.IG_API_VERSION }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decide what to do
+        id: pick
+        run: |
+          READY=$(python3 scripts/qtool.py next ready)
+          PENDING=$(python3 scripts/qtool.py next pending)
+          AUTO="${{ vars.AUTO_POST }}"
+          WANT_POST=false
+          if [ "$AUTO" = "true" ] || [ "${{ inputs.post_now }}" = "true" ]; then WANT_POST=true; fi
+          if [ -n "$READY" ]; then ID="$READY"; MAKE=false
+          elif [ -n "$PENDING" ]; then ID="$PENDING"; MAKE=true
+          else ID=""; MAKE=false; fi
+          echo "id=$ID" >> "$GITHUB_OUTPUT"; echo "make=$MAKE" >> "$GITHUB_OUTPUT"; echo "want_post=$WANT_POST" >> "$GITHUB_OUTPUT"
+          echo "Next reel: ${ID:-none} | needs making: $MAKE | will publish: $WANT_POST"
+          if [ -z "$ID" ]; then
+            gh issue create --title "Autopilot: no reels left in the queue" --body "Add more reels to content/reels.json and queue/queue.json, or run the 'Write new reel ideas' workflow." || true
+          fi
+          if [ "$READY" != "" ] && [ "$WANT_POST" = "false" ]; then echo "A finished reel ($READY) is waiting for your approval. Run this workflow with post_now = true, or set AUTO_POST = true."; fi
+
+      - uses: actions/setup-python@v5
+        if: steps.pick.outputs.make == 'true'
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: System packages
+        if: steps.pick.outputs.make == 'true'
+        run: sudo apt-get update -y && sudo apt-get install -y ffmpeg libcairo2 fonts-poppins || sudo apt-get install -y ffmpeg libcairo2
+      - name: Python packages
+        if: steps.pick.outputs.make == 'true'
+        run: pip install -r requirements.txt
+      - name: Install the Poppins font for captions
+        if: steps.pick.outputs.make == 'true'
+        run: mkdir -p ~/.fonts && cp assets/fonts/*.ttf ~/.fonts/ && fc-cache -f && fc-list | grep -i poppins | head -2
+      - name: Cache voice and face models
+        if: steps.pick.outputs.make == 'true'
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: models-v1
+      - name: Download models if not cached
+        if: steps.pick.outputs.make == 'true'
+        run: bash scripts/get_models.sh
+
+      - name: Make the pictures
+        if: steps.pick.outputs.make == 'true'
+        run: python3 scripts/generate_images.py "${{ steps.pick.outputs.id }}"
+      - name: Render the reel
+        if: steps.pick.outputs.make == 'true'
+        run: |
+          mkdir -p site out
+          python3 scripts/render.py "${{ steps.pick.outputs.id }}" --out "site/${{ steps.pick.outputs.id }}.mp4"
+          touch site/.nojekyll
+          ls -la site
+      - name: Keep a copy so you can watch it
+        if: steps.pick.outputs.make == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: reel-${{ steps.pick.outputs.id }}
+          path: site/*.mp4
+          retention-days: 14
+
+      - name: Put the video on a public address
+        if: steps.pick.outputs.make == 'true'
+        uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.pick.outputs.make == 'true'
+        with:
+          path: site
+      - name: Publish the address
+        id: deploy
+        if: steps.pick.outputs.make == 'true'
+        uses: actions/deploy-pages@v4
+
+      - name: Work out the video address
+        id: url
+        if: steps.pick.outputs.id != ''
+        run: |
+          OWNER="${GITHUB_REPOSITORY_OWNER,,}"; REPO="${GITHUB_REPOSITORY#*/}"
+          echo "video=https://${OWNER}.github.io/${REPO}/${{ steps.pick.outputs.id }}.mp4" >> "$GITHUB_OUTPUT"
+
+      - name: Hold for your approval (review mode)
+        if: steps.pick.outputs.make == 'true' && steps.pick.outputs.want_post == 'false' && inputs.dry_run != true
+        run: |
+          python3 scripts/qtool.py mark "${{ steps.pick.outputs.id }}" ready
+          echo "Reel ${{ steps.pick.outputs.id }} is rendered. Download it from the run's Artifacts section to watch it, then run this workflow again with post_now = true."
+
+      - name: Post to Instagram
+        id: post
+        if: steps.pick.outputs.id != '' && (steps.pick.outputs.want_post == 'true' || inputs.dry_run == true)
+        run: |
+          python3 scripts/qtool.py caption "${{ steps.pick.outputs.id }}" > caption.txt
+          ARGS=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="--dry-run"; fi
+          python3 scripts/publish.py --video-url "${{ steps.url.outputs.video }}" --caption-file caption.txt --result publish_result.json $ARGS
+          if [ "${{ inputs.dry_run }}" != "true" ]; then
+            MID=$(python3 -c "import json;print(json.load(open('publish_result.json'))['media_id'])")
+            PL=$(python3 -c "import json;print(json.load(open('publish_result.json')).get('permalink',''))")
+            python3 scripts/qtool.py mark "${{ steps.pick.outputs.id }}" posted --media-id "$MID" --permalink "$PL"
+            echo "posted=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Save the queue
+        if: always() && inputs.dry_run != true && steps.pick.outputs.id != ''
+        run: |
+          git config user.name "autopilot"; git config user.email "autopilot@users.noreply.github.com"
+          git add queue/queue.json
+          git diff --cached --quiet || git commit -m "queue: ${{ steps.pick.outputs.id }}"
+          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push && break || sleep 5; done
+
+      - name: Warn when the queue is running low
+        if: always()
+        run: |
+          N=$(python3 scripts/qtool.py count pending)
+          echo "Reels still waiting: $N"
+          if [ "$N" -lt 3 ]; then
+            gh issue list --state open --search "Queue is running low in:title" --json number --jq 'length' | grep -q '^0$' && \
+              gh issue create --title "Queue is running low ($N reels left)" --body "Run the 'Write new reel ideas' workflow or add reels to content/reels.json." || true
+          fi
+
+      - name: Tell me if something broke
+        if: failure()
+        run: |
+          gh issue create --title "Autopilot failed on $(date -u +%F)" --body "Open the run to see which step stopped: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}. Nothing half-finished gets posted. If it says TOKEN_EXPIRED, make a new token and update the IG_ACCESS_TOKEN secret." || true
