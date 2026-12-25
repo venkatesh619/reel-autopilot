@@ -1,0 +1,441 @@
+{
+ "style_suffix": "cinematic film still, shot on anamorphic lens, soft volumetric light, golden hour glow, teal and warm orange color grade, shallow depth of field, subtle 35mm film grain, realistic skin texture, natural candid expression, moody and elegant, no text, no logos, no watermark",
+ "reels": {
+  "r03_how_was_your_day": {
+   "name": "How was your day",
+   "caption": "“How was your day” gets a one word answer. Try one of these instead:\n\n1. What was the best part of your day?\n2. What are you looking forward to this weekend?\n3. What's the last thing that made you laugh?\n\nComment 1, 2 or 3 and tell me which one you'd actually answer.\n\n#datingtips #firstmessage #datingadvice #interracialdating",
+   "cta": "Comment 1, 2 or 3",
+   "scenes": [
+    {
+     "spoken": "How was your day is why your chats die.",
+     "text": "“How was your day” kills chats",
+     "prompt": "a young white woman sitting alone at a cafe table looking down at her phone with a flat unimpressed expression, window light"
+    },
+    {
+     "spoken": "It's a question with a one word answer. Good. Fine. Done.",
+     "text": "Good. Fine. Done.",
+     "prompt": "a Black man in his late twenties slouching on a sofa at night looking bored at his phone, soft lamp light"
+    },
+    {
+     "spoken": "Try this instead. What was the best part of your day?",
+     "text": "Ask for the best part",
+     "prompt": "a smiling Black woman in her late twenties typing on her phone by a sunlit window, warm light"
+    },
+    {
+     "spoken": "Or. What are you looking forward to this weekend?",
+     "text": "Or: this weekend?",
+     "prompt": "a white man in his thirties smiling at his phone while walking in a park on a weekend morning"
+    },
+    {
+     "spoken": "Or. What's the last thing that made you laugh?",
+     "text": "Or: last thing that made you laugh?",
+     "prompt": "a Black woman and a white man laughing together at a cafe table with two coffee mugs, shoulders up, warm light"
+    },
+    {
+     "spoken": "Pick one. Then actually read the answer.",
+     "text": "Then read the answer",
+     "prompt": "a young Black woman reading a message on her phone with a warm attentive smile, cozy evening room"
+    },
+    {
+     "spoken": "Which one will you try? Comment one, two, or three.",
+     "text": "Which will you try?",
+     "prompt": "a white woman lying on a sofa holding her phone and smiling softly, cozy lamp light"
+    }
+   ]
+  },
+  "r04_meeting_families": {
+   "name": "Meeting each other's families",
+   "caption": "Meeting each other's families goes better when you're on the same page first. Three things to talk about before the dinner: what your families expect, which traditions you want to keep, and what you'll do if someone says something rude.\n\nSave this for the big day.\n\n#interracialcouples #meetingtheparents #datingadvice #relationshiptips",
+   "cta": "Save for dinner day",
+   "scenes": [
+    {
+     "spoken": "Before you meet each other's families, talk about these three things.",
+     "text": "Before you meet the families",
+     "prompt": "a warm multigenerational family of eight, mixed ethnicities, sitting around a large dinner table sharing food and laughing, warm light"
+    },
+    {
+     "spoken": "One. What do your families expect from a partner? Not what you expect. What they expect.",
+     "text": "1. What do they expect?",
+     "prompt": "an older Black couple sitting side by side on a sofa with kind but serious expressions, looking toward the camera, living room, afternoon light"
+    },
+    {
+     "spoken": "Two. Which traditions do you want to keep? Holidays, food, language.",
+     "text": "2. Traditions to keep",
+     "prompt": "a mixed-heritage family of five celebrating a holiday dinner around a candlelit table, laughing, warm glow"
+    },
+    {
+     "spoken": "Three. What will you do if someone is rude? Decide it together, before dinner.",
+     "text": "3. Plan for rude comments",
+     "prompt": "a young Black man and a white woman standing close at a front door whispering to each other, slightly nervous, holding a bouquet of flowers, dusk light"
+    },
+    {
+     "spoken": "You're a team before you walk in.",
+     "text": "Be a team first",
+     "prompt": "a young interracial couple holding hands at a front door, smiling at each other, ready to go in, porch light, dusk"
+    },
+    {
+     "spoken": "Save this for the big dinner.",
+     "text": "Save this",
+     "prompt": "a white woman hugging an older Black woman at a front door, warm greeting, golden hour light"
+    }
+   ]
+  },
+  "r05_first_dates": {
+   "name": "First dates that aren't dinner",
+   "caption": "Dinner is a lot of pressure for a first date. Try a bookstore, a morning market or a cooking class. Public, short and easy to talk.\n\nSend this to someone you'd go with.\n\n#firstdateideas #datingtips #interracialdating",
+   "cta": "Send to your next date",
+   "scenes": [
+    {
+     "spoken": "Skip dinner. Do one of these three things instead.",
+     "text": "Skip dinner",
+     "prompt": "a woman in her thirties sitting alone at a candlelit restaurant table checking her watch, empty chair across from her, dim warm light"
+    },
+    {
+     "spoken": "One. A bookstore. You learn their taste in two minutes.",
+     "text": "1. A bookstore",
+     "prompt": "a Black man and a white woman laughing in a bookstore aisle, each holding a book, warm light"
+    },
+    {
+     "spoken": "Two. A morning market. Walking gives you something to talk about.",
+     "text": "2. A morning market",
+     "prompt": "a white man and a Black woman walking through a morning farmers market sharing a peach and laughing, soft sunlight"
+    },
+    {
+     "spoken": "Three. A cooking class. It's easy to laugh when the sauce splits.",
+     "text": "3. A cooking class",
+     "prompt": "a Black woman and a white man laughing in a cooking class kitchen with flour on their hands, bright light"
+    },
+    {
+     "spoken": "Keep it public. Keep it under two hours.",
+     "text": "Public. Under 2 hours.",
+     "prompt": "a young interracial couple talking and smiling at an outdoor cafe table in the sun, shoulders up"
+    },
+    {
+     "spoken": "Send this to someone you'd go with.",
+     "text": "Send this",
+     "prompt": "a smiling Black woman looking at her phone on a sunny city street, about to send a message"
+    }
+   ]
+  },
+  "r06_photo_mistakes": {
+   "name": "Profile photo mistakes",
+   "caption": "Three photo mistakes that quietly cost matches: sunglasses in every photo, a group photo where nobody can tell which one is you, and a photo from six years ago.\n\nFix one today. Which one were you guilty of? Comment the number.\n\n#datingprofile #onlinedating #datingtips",
+   "cta": "Comment your mistake #",
+   "scenes": [
+    {
+     "spoken": "Three photo mistakes that cost you matches.",
+     "text": "3 photo mistakes",
+     "prompt": "a skeptical man in his thirties looking at a dating profile on his phone, close-up of his face, indoor light"
+    },
+    {
+     "spoken": "One. Sunglasses in every photo. People want to see your eyes.",
+     "text": "1. Sunglasses in every photo",
+     "prompt": "close-up portrait of a Black woman wearing dark sunglasses outdoors, smiling, eyes hidden, blurred street background, daylight"
+    },
+    {
+     "spoken": "Two. A group photo where nobody can tell which one is you.",
+     "text": "2. Which one is you?",
+     "prompt": "a group photo of five friends in similar casual outfits laughing on a rooftop at golden hour, hard to tell who is who"
+    },
+    {
+     "spoken": "Three. A photo from six years ago. Show who shows up to the date.",
+     "text": "3. A photo from 6 years ago",
+     "prompt": "a faded old printed photograph of a young white man lying on a wooden desk, warm light, slightly yellowed paper"
+    },
+    {
+     "spoken": "Fix one of these today. Save this.",
+     "text": "Fix one today",
+     "prompt": "a relaxed white man smiling warmly at the camera in natural window light, clear friendly portrait, head and shoulders"
+    }
+   ]
+  },
+  "r07_were_back": {
+   "name": "We're back (no website)",
+   "caption": "This page is back. Dating and relationship advice for couples, and for the families that come with them. Comment a topic you want covered next.\n\n#interracialdating #datingadvice #relationshiptips",
+   "cta": "Comment a topic",
+   "scenes": [
+    {
+     "spoken": "This page went quiet for two years. We're back.",
+     "text": "We're back",
+     "prompt": ""
+    },
+    {
+     "spoken": "Dating advice for couples, and for the families that come with them.",
+     "text": "Dating and family advice",
+     "prompt": ""
+    },
+    {
+     "spoken": "Short tips you can use tonight.",
+     "text": "Tips you can use tonight",
+     "prompt": ""
+    },
+    {
+     "spoken": "Comment a topic you want covered next.",
+     "text": "What should we cover next?",
+     "prompt": ""
+    }
+   ]
+  },
+  "r08_dont_say_fine": {
+   "name": "Stop saying I'm fine",
+   "caption": "Saying “I'm fine” ends the conversation before it starts. Try one of these instead, and tell your partner what you actually need.\n\nSend this to the person who always says fine.\n\n#relationshiptips #communication #datingadvice",
+   "cta": "Send to your “fine” person",
+   "scenes": [
+    {
+     "spoken": "Stop saying I'm fine when you're not.",
+     "text": "Stop saying “I'm fine”",
+     "prompt": "a young Black woman sitting on a sofa looking quietly upset, her white partner out of focus beside her, warm evening light"
+    },
+    {
+     "spoken": "It ends the conversation before it starts.",
+     "text": "It shuts the door",
+     "prompt": "a white man and a Black woman sitting at opposite ends of a sofa, silent, evening light"
+    },
+    {
+     "spoken": "Try this. I'm a little stressed, and I don't know why yet.",
+     "text": "Name the feeling",
+     "prompt": "a Black woman speaking honestly to a white man at a kitchen table, both calm, evening light"
+    },
+    {
+     "spoken": "Or. I need ten minutes, then I want to talk.",
+     "text": "Ask for time, not silence",
+     "prompt": "a man sitting on a balcony at dusk with a cup of tea, calm, his partner visible inside through the glass"
+    },
+    {
+     "spoken": "Or. Can you just listen right now?",
+     "text": "Ask for what you need",
+     "prompt": "a couple on a sofa, the woman resting her head on his shoulder while he listens, soft lamp light"
+    },
+    {
+     "spoken": "Send this to the person who says fine.",
+     "text": "Send this",
+     "prompt": "a smiling Black woman looking at her phone on a sofa, cozy evening light"
+    }
+   ]
+  },
+  "r09_meet_my_family": {
+   "name": "Bringing up meeting your family",
+   "caption": "Want your partner to meet your family? Don't spring it on them. Ask early, say who will be there, and keep the first visit short.\n\nSave this for when you're ready.\n\n#meetingtheparents #interracialcouples #relationshiptips",
+   "cta": "Save for later",
+   "scenes": [
+    {
+     "spoken": "Want your partner to meet your family? Don't spring it on them.",
+     "text": "Meet the family, gently",
+     "prompt": "a young interracial couple on a park bench talking kindly and seriously, golden hour"
+    },
+    {
+     "spoken": "One. Ask early. Give them weeks, not days.",
+     "text": "1. Ask early",
+     "prompt": "a wall calendar with one date circled in a sunny kitchen, no people"
+    },
+    {
+     "spoken": "Two. Tell them who will be there and what to expect.",
+     "text": "2. Say who will be there",
+     "prompt": "a mother and daughter setting a family dinner table together in a warm kitchen"
+    },
+    {
+     "spoken": "Three. Give them a way out. A short visit is fine.",
+     "text": "3. Keep it short",
+     "prompt": "a couple standing in a doorway saying goodbye to a smiling older couple, evening porch light"
+    },
+    {
+     "spoken": "Save this for when you're ready.",
+     "text": "Save this",
+     "prompt": "two coffee mugs on a sunny windowsill beside a small plant, no people"
+    }
+   ]
+  },
+  "r10_date_three": {
+   "name": "Three questions for date three",
+   "caption": "By date three, skip the small talk. Ask what they're working toward, what a good week looks like, and what they need when things get hard.\n\nPick one and comment which you'd ask first.\n\n#datingtips #firstdate #datingadvice",
+   "cta": "Comment your pick",
+   "scenes": [
+    {
+     "spoken": "By date three, ask these questions.",
+     "text": "Date three questions",
+     "prompt": "a mixed-ethnicity couple sharing dessert at a restaurant, leaning in, warm candlelight"
+    },
+    {
+     "spoken": "One. What are you working toward this year?",
+     "text": "1. What are you working toward?",
+     "prompt": "a woman with a notebook and a coffee, smiling and thinking, cafe window light"
+    },
+    {
+     "spoken": "Two. What does a good week look like for you?",
+     "text": "2. A good week for you?",
+     "prompt": "a man laughing while cooking in a home kitchen, warm light"
+    },
+    {
+     "spoken": "Three. What do you need from a partner when things get hard?",
+     "text": "3. What do you need when it's hard?",
+     "prompt": "two people walking close together under one umbrella on a city street at night, reflections"
+    },
+    {
+     "spoken": "Pick one. Then listen to the whole answer.",
+     "text": "Then really listen",
+     "prompt": "a Black woman and a white man listening to each other across a cafe table, warm light"
+    }
+   ]
+  },
+  "r11_red_flags_texting": {
+   "name": "Red flags in week one of texting",
+   "caption": "Three early red flags: they only text late at night, every plan is a maybe, and a simple question makes them annoyed. One of these alone isn't a verdict, but notice the pattern early.\n\nSave this.\n\n#redflags #datingtips #onlinedating",
+   "cta": "Save this",
+   "scenes": [
+    {
+     "spoken": "Three red flags in the first week of texting.",
+     "text": "3 red flags in week one",
+     "prompt": "a man frowning at his phone in a dim room, cool screen light on his face"
+    },
+    {
+     "spoken": "One. They only text late at night.",
+     "text": "1. Only texts at night",
+     "prompt": "a smartphone glowing on a dark nightstand at 2 a.m., no people"
+    },
+    {
+     "spoken": "Two. They dodge every plan. Next week, maybe.",
+     "text": "2. Every plan is “maybe”",
+     "prompt": "a woman waiting at a cafe table checking her phone, empty seat opposite, rainy window"
+    },
+    {
+     "spoken": "Three. They get annoyed when you ask a simple question.",
+     "text": "3. Simple questions annoy them",
+     "prompt": "a woman looking confused and hurt while reading a message on her phone, kitchen, evening"
+    },
+    {
+     "spoken": "Notice it early. Save this.",
+     "text": "Notice it early",
+     "prompt": "a woman looking calmly at her phone with a thoughtful expression, soft morning light"
+    }
+   ]
+  },
+  "r12_ask_dont_assume": {
+   "name": "Ask, don't assume",
+   "caption": "Different backgrounds, same goal. Three questions that replace guessing with curiosity: what does this tradition mean to you, teach me how your family does it, and what should I know before I meet everyone?\n\nSave this.\n\n#interracialdating #interracialcouples #relationshiptips",
+   "cta": "Save this",
+   "scenes": [
+    {
+     "spoken": "Different backgrounds? Ask, don't assume.",
+     "text": "Ask, don't assume",
+     "prompt": "an interracial couple on a sofa looking at a family photo album together, warm light"
+    },
+    {
+     "spoken": "Try this. What does this tradition mean to you?",
+     "text": "What does this mean to you?",
+     "prompt": "a Black woman showing a white man a decorated holiday table and explaining it, both smiling, warm light"
+    },
+    {
+     "spoken": "Or. Teach me how your family does it.",
+     "text": "Teach me how your family does it",
+     "prompt": "a white man and a Black woman cooking together in a home kitchen, she guiding him, laughing"
+    },
+    {
+     "spoken": "Or. What should I know before I meet everyone?",
+     "text": "What should I know first?",
+     "prompt": "a young man and woman standing by a car outside a family home, talking before going in, afternoon light"
+    },
+    {
+     "spoken": "Curiosity beats guessing, every time. Save this.",
+     "text": "Curiosity beats guessing",
+     "prompt": "a couple smiling at each other at a dinner table, relaxed and close, warm light"
+    }
+   ]
+  },
+  "r13_long_distance": {
+   "name": "Long distance habits",
+   "caption": "Long distance works when you keep three habits: a call at a set time, small updates not just big news, and always knowing when you'll see each other next.\n\nSend this to your long distance person.\n\n#longdistancerelationship #relationshiptips #couples",
+   "cta": "Send to your person",
+   "scenes": [
+    {
+     "spoken": "Long distance works if you do these three things.",
+     "text": "Long distance, 3 habits",
+     "prompt": "a woman on a video call on her laptop in a cozy apartment at night, smiling at the screen, warm lamp light"
+    },
+    {
+     "spoken": "One. A call at a set time, even if it's short.",
+     "text": "1. A call at a set time",
+     "prompt": "a smartphone propped on a desk next to a small clock in the evening, warm light, no people"
+    },
+    {
+     "spoken": "Two. Share small things, not just big news.",
+     "text": "2. Share the small stuff",
+     "prompt": "a man taking a photo of his lunch at a cafe table, smiling, to send to someone"
+    },
+    {
+     "spoken": "Three. Always know when you'll see each other next.",
+     "text": "3. Know the next visit",
+     "prompt": "a couple hugging joyfully at an airport arrivals gate, soft light"
+    },
+    {
+     "spoken": "Send this to your long distance person.",
+     "text": "Send this",
+     "prompt": "a smiling woman looking at her phone on a train, golden hour light through the window"
+    }
+   ]
+  },
+  "r14_how_to_apologize": {
+   "name": "Apologize in three sentences",
+   "caption": "A real apology fits in three sentences: I was wrong to do that, I can see how it hurt you, and here's what I'll do differently. No “but”, no excuses.\n\nSave this.\n\n#relationshiptips #communication #datingadvice",
+   "cta": "Save this",
+   "scenes": [
+    {
+     "spoken": "Here's how to apologize in three sentences.",
+     "text": "Apologize in 3 sentences",
+     "prompt": "a man sitting across a table from a woman, sincere, quiet living room, afternoon light"
+    },
+    {
+     "spoken": "One. I was wrong to do that.",
+     "text": "1. I was wrong",
+     "prompt": "close-up of a man with sincere eyes speaking, soft window light"
+    },
+    {
+     "spoken": "Two. I can see how it hurt you.",
+     "text": "2. I see how it hurt",
+     "prompt": "a Black woman listening, emotional but open, soft light"
+    },
+    {
+     "spoken": "Three. Here's what I'll do differently.",
+     "text": "3. Here's what changes",
+     "prompt": "a couple holding hands across a table, calm, warm evening light"
+    },
+    {
+     "spoken": "No but. No excuses. Save this.",
+     "text": "No “but”. No excuses.",
+     "prompt": "a couple embracing on a sofa after a hard talk, relieved, soft lamp light"
+    }
+   ]
+  },
+  "r15_free_dates": {
+   "name": "Free date ideas",
+   "caption": "Three free dates that feel special: watch the sunset from somewhere high, walk a neighborhood you've never been to, and have a picnic with food from home.\n\nComment 1, 2 or 3.\n\n#datingtips #dateideas #relationshiptips",
+   "cta": "Comment 1, 2 or 3",
+   "scenes": [
+    {
+     "spoken": "Three free dates that feel special.",
+     "text": "3 free dates",
+     "prompt": "a couple sitting on a blanket on a hill at sunset looking at a city skyline, golden light"
+    },
+    {
+     "spoken": "One. Watch the sunset somewhere high.",
+     "text": "1. Sunset from a high spot",
+     "prompt": "two people sitting on a rooftop watching the sunset, warm rim light, shoulders up"
+    },
+    {
+     "spoken": "Two. Walk a neighborhood you've never been to.",
+     "text": "2. A new neighborhood",
+     "prompt": "a couple walking down a colorful street, pointing at things and laughing"
+    },
+    {
+     "spoken": "Three. A picnic with food from home.",
+     "text": "3. Picnic with food from home",
+     "prompt": "a couple having a picnic in a park sharing homemade food, dappled sunlight"
+    },
+    {
+     "spoken": "Which one would you pick? Comment a number.",
+     "text": "Which would you pick?",
+     "prompt": "a smiling Black woman and a white man looking at each other, outdoors, golden hour"
+    }
+   ]
+  }
+ }
+}
