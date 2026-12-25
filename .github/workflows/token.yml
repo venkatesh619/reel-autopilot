@@ -1,0 +1,40 @@
+name: Keep the Instagram token alive
+
+on:
+  schedule:
+    - cron: "10 2 1,15 * *"    # twice a month
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      OUT: token.new
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Refresh
+        id: r
+        run: python3 scripts/refresh_token.py | tee r.log
+      - name: Store the new token if Instagram gave a different one
+        run: |
+          if grep -q "NEW_TOKEN_DIFFERENT=yes" r.log; then
+            if [ -n "${{ secrets.GH_PAT }}" ]; then
+              GH_TOKEN="${{ secrets.GH_PAT }}" gh secret set IG_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY" < token.new
+              echo "Saved the new token."
+            else
+              gh issue create --title "Instagram token changed: update the secret" --body "The token was refreshed but changed, and no GH_PAT secret is set to store it automatically. Generate a new token in the Meta app dashboard and paste it into the IG_ACCESS_TOKEN secret." || true
+            fi
+          fi
+      - name: Tell me if refresh failed
+        if: failure()
+        run: |
+          gh issue create --title "Instagram token refresh failed" --body "Generate a new token in the Meta app dashboard and update the IG_ACCESS_TOKEN secret. Run: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" || true
