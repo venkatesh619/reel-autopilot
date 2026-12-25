@@ -436,6 +436,450 @@
      "prompt": "a smiling Black woman and a white man looking at each other, outdoors, golden hour"
     }
    ]
+  },
+  "r16_tell_parents": {
+   "name": "Telling your parents",
+   "caption": "Telling your parents you're dating someone from a different culture? Start with these three lines. They keep the talk calm and give your parents room to listen.\n\nSend this to someone who is about to have that conversation.\n\n#interracialdating #meetingtheparents #relationshiptips",
+   "cta": "Send before the big talk",
+   "scenes": [
+    {
+     "spoken": "Telling your parents about your partner? Say these three lines first.",
+     "text": "Telling your parents? Say this first",
+     "prompt": "a young Black woman and a white man sitting close on a sofa, nervous and holding hands, about to talk to someone off camera, warm evening light"
+    },
+    {
+     "spoken": "One. I'm happy, and I wanted you to hear it from me.",
+     "text": "1. I'm happy. Hear me out",
+     "prompt": "a Black woman speaking calmly to her mother across a kitchen table, her mother listening closely, warm light"
+    },
+    {
+     "spoken": "Two. I'm not asking you to agree today. I'm asking you to listen.",
+     "text": "2. Listen first, agree later",
+     "prompt": "a white man talking gently with an older couple on a living room sofa, calm and respectful, afternoon light"
+    },
+    {
+     "spoken": "Three. I'd love for you to meet them, whenever you're ready.",
+     "text": "3. Meet them when ready",
+     "prompt": "an older Black father hugging his grown daughter in a living room, warm light, her partner waiting softly out of focus in the doorway"
+    },
+    {
+     "spoken": "Send this to someone who's about to have that talk.",
+     "text": "Send this before the talk",
+     "prompt": "a young woman looking at her phone on a sofa, nervous but hopeful, soft window light"
+    }
+   ]
+  },
+  "r17_kind_phrases": {
+   "name": "Kind phrases that hurt",
+   "caption": "Three things that sound kind but can hurt your partner: \"I don't see color\", \"Where are you really from?\" and \"You're not like the others.\" Ask about their story and listen to the whole answer instead.\n\nSend this to your partner and ask which one they've heard.\n\n#interracialcouples #datingadvice #relationshiptips",
+   "cta": "Send to your partner",
+   "scenes": [
+    {
+     "spoken": "Three kind-sounding things that quietly hurt your partner.",
+     "text": "3 kind phrases that hurt",
+     "prompt": "a Black woman at a dinner table listening with a polite but uncomfortable expression, warm light, shoulders up"
+    },
+    {
+     "spoken": "One. \"I don't see color.\" It skips over who they actually are.",
+     "text": "1. “I don't see color”",
+     "prompt": "a thoughtful Black man standing by a window, soft daylight"
+    },
+    {
+     "spoken": "Two. \"Where are you really from?\" It tells them they don't belong.",
+     "text": "2. “Where are you really from?”",
+     "prompt": "a young South Asian woman at a cafe table with a polite tight smile, someone off camera asking a question, warm light"
+    },
+    {
+     "spoken": "Three. \"You're not like the others.\" That's no compliment.",
+     "text": "3. “You're not like the others”",
+     "prompt": "a woman at a party with a stiff smile, blurred guests behind her, warm light"
+    },
+    {
+     "spoken": "Try this instead. Ask about their story, then really listen.",
+     "text": "Ask. Then really listen",
+     "prompt": "two friends laughing over coffee at a cafe, relaxed and open, warm light"
+    }
+   ]
+  },
+  "r18_rude_comment": {
+   "name": "Rude comment in public",
+   "caption": "A stranger says something rude about your relationship. Pause, say one calm line, and check in with your partner afterwards. You don't owe anyone a debate.\n\nSave this for the day you need it.\n\n#interracialcouples #relationshiptips #couples",
+   "cta": "Save for that day",
+   "scenes": [
+    {
+     "spoken": "A stranger just said something rude about your relationship. Now what?",
+     "text": "Rude comment in public?",
+     "prompt": "an interracial couple at a restaurant table, the woman looking taken aback, her partner beside her, warm light"
+    },
+    {
+     "spoken": "One. Breathe. You don't owe them a reaction.",
+     "text": "1. Pause. No reaction owed",
+     "prompt": "a man exhaling calmly outdoors with his eyes closed, soft evening light"
+    },
+    {
+     "spoken": "Two. One calm line. That's not okay, and we're done here.",
+     "text": "2. One calm line",
+     "prompt": "an interracial couple walking away together, hands held, calm street at dusk"
+    },
+    {
+     "spoken": "Three. Check in with your partner. Ask how they're doing, and don't try to fix it.",
+     "text": "3. Check in. Don't fix",
+     "prompt": "an interracial couple on a bench, she leans on his shoulder while he listens, soft evening light"
+    },
+    {
+     "spoken": "Save this for the day you need it.",
+     "text": "Save it for that day",
+     "prompt": "a phone lying on a wooden table next to a mug, soft light, no people"
+    }
+   ]
+  },
+  "r19_before_dinner": {
+   "name": "Before the family dinner",
+   "caption": "Before your first dinner with their family, learn three things: how to greet the elders, the food rules, and three words in their language. Ask your partner, don't guess.\n\nComment a culture and we'll cover it next.\n\n#meetingtheparents #interracialdating #datingadvice",
+   "cta": "Comment their culture",
+   "scenes": [
+    {
+     "spoken": "Before the first family dinner, learn these three things about their culture.",
+     "text": "3 things before family dinner",
+     "prompt": "a white man at a front door holding a gift and a small bouquet, a nervous smile, his Black partner beside him, dusk light"
+    },
+    {
+     "spoken": "One. How to greet the elders. Ask your partner, don't guess.",
+     "text": "1. How to greet elders",
+     "prompt": "a young man greeting an older woman politely at a doorway, warm light"
+    },
+    {
+     "spoken": "Two. The food rules. Who eats first, what to avoid, what to bring.",
+     "text": "2. The food rules",
+     "prompt": "a family dining table full of home-cooked dishes, hands passing plates, warm light"
+    },
+    {
+     "spoken": "Three. Three words in their language. Hello, thank you, delicious.",
+     "text": "3. Three words in their language",
+     "prompt": "a woman teaching her partner a phrase in her kitchen, both laughing, warm light"
+    },
+    {
+     "spoken": "Comment a culture, and we'll cover it next.",
+     "text": "Comment their culture",
+     "prompt": "an interracial couple smiling at a dinner table, relaxed, warm candlelight"
+    }
+   ]
+  },
+  "r20_before_serious": {
+   "name": "Four talks before it gets serious",
+   "caption": "Before it gets serious, have four conversations: holidays, language at home, money habits and family boundaries. They feel awkward for ten minutes and save months of guessing.\n\nSend this to your partner and pick one to start with tonight.\n\n#relationshiptips #interracialcouples #couplesgoals",
+   "cta": "Send to your partner",
+   "scenes": [
+    {
+     "spoken": "Four conversations to have before you get serious.",
+     "text": "4 talks before it's serious",
+     "prompt": "an interracial couple walking in a park and talking seriously but warmly, golden hour"
+    },
+    {
+     "spoken": "One. Holidays. Whose house, which traditions, how often.",
+     "text": "1. Holidays",
+     "prompt": "a festive dinner table with candles and dishes, family hands reaching, warm light"
+    },
+    {
+     "spoken": "Two. Language at home. What will you speak, and what will your family expect?",
+     "text": "2. Language at home",
+     "prompt": "a woman on a video call with her grandmother, her partner waving from behind her, cozy room, warm light"
+    },
+    {
+     "spoken": "Three. Money. Who pays, who saves, who decides.",
+     "text": "3. Money habits",
+     "prompt": "a couple at a kitchen table with a laptop and coffee, calm and talking, morning light"
+    },
+    {
+     "spoken": "Four. Family boundaries. Send this to your partner and talk it through.",
+     "text": "4. Family boundaries",
+     "prompt": "a couple on a balcony at dusk talking quietly, warm city lights"
+    }
+   ]
+  },
+  "r21_love_you_language": {
+   "name": "I love you in their language",
+   "caption": "Learn \"I love you\" in your partner's language this week. Ask them to say it slowly, say it back and let them laugh at your accent, then leave a note where they'll find it.\n\nComment your partner's language and we'll make a pronunciation reel.\n\n#interracialdating #relationshiptips #couples",
+   "cta": "Comment their language",
+   "scenes": [
+    {
+     "spoken": "Learn I love you in your partner's language. Tonight.",
+     "text": "Learn it in their language",
+     "prompt": "a woman whispering something to her smiling partner on a sofa, cozy lamp light"
+    },
+    {
+     "spoken": "Step one. Ask them to say it slowly.",
+     "text": "1. Ask them to go slowly",
+     "prompt": "a man listening carefully while his partner speaks, close and warm, soft light"
+    },
+    {
+     "spoken": "Step two. Say it back, and let them laugh at your accent.",
+     "text": "2. Say it back",
+     "prompt": "an interracial couple laughing together in a kitchen, warm light"
+    },
+    {
+     "spoken": "Step three. Write it on a note. Leave it where they'll find it.",
+     "text": "3. Leave a note",
+     "prompt": "a handwritten note next to a coffee mug on a kitchen counter, morning light, no people"
+    },
+    {
+     "spoken": "Comment your partner's language, and we'll make a pronunciation reel.",
+     "text": "Comment their language",
+     "prompt": "a smiling Black woman looking at her phone on a sofa, warm evening light"
+    }
+   ]
+  },
+  "r22_cook_the_dish": {
+   "name": "Cook the dish you grew up on",
+   "caption": "Free date night: cook the dish you grew up on. Pick the one your family makes on special days, teach instead of performing, then swap next week.\n\nSend this to your date night partner.\n\n#dateideas #interracialcouples #datingtips",
+   "cta": "Send to your partner",
+   "scenes": [
+    {
+     "spoken": "Free date night idea. Cook the dish you grew up on.",
+     "text": "Cook your childhood dish",
+     "prompt": "a Black woman and a white man cooking together in a home kitchen, steam rising, warm light"
+    },
+    {
+     "spoken": "One. Pick the dish your family makes on special days.",
+     "text": "1. Pick your family's dish",
+     "prompt": "a woman looking through an old handwritten recipe card in a kitchen, warm light"
+    },
+    {
+     "spoken": "Two. Teach, don't perform. Let them make mistakes.",
+     "text": "2. Teach. Let them mess up",
+     "prompt": "a man laughing with flour on his hands in a bright kitchen"
+    },
+    {
+     "spoken": "Three. Swap next week. Now you cook theirs.",
+     "text": "3. Swap next week",
+     "prompt": "a couple swapping places at the stove, laughing, warm kitchen light"
+    },
+    {
+     "spoken": "Send this to your date night partner.",
+     "text": "Send to your partner",
+     "prompt": "an interracial couple eating at a candlelit table, smiling, warm light"
+    }
+   ]
+  },
+  "r23_ask_us": {
+   "name": "Ask your question",
+   "caption": "Dating across cultures and have a question? Ask it in the comments. The top three get their own reel.\n\nWhat's the one question you wish someone would answer?\n\n#interracialdating #datingadvice #relationshiptips",
+   "cta": "Comment your question",
+   "scenes": [
+    {
+     "spoken": "Dating across cultures? Ask your question. The top three get a reel.",
+     "text": "Ask your question",
+     "prompt": "a young woman smiling at her phone in a bright cafe, curious expression"
+    },
+    {
+     "spoken": "Questions like, how do I tell my family?",
+     "text": "How do I tell my family?",
+     "prompt": "a young man thinking by a window with a coffee, soft daylight"
+    },
+    {
+     "spoken": "Or, what do I say when someone asks rude questions?",
+     "text": "Rude questions? What do I say?",
+     "prompt": "a woman looking calmly at someone off camera, composed, cafe light"
+    },
+    {
+     "spoken": "Or, how do we split holidays between two families?",
+     "text": "How do we split the holidays?",
+     "prompt": "an interracial couple at a table with two calendars and coffee, thoughtful, warm light"
+    },
+    {
+     "spoken": "Comment yours below. The top three get a reel.",
+     "text": "Comment your question",
+     "prompt": "a close-up of a smiling woman typing on her phone, warm light"
+    }
+   ]
+  },
+  "r24_nye_resolutions": {
+   "name": "Three resolutions worth keeping",
+   "caption": "Three relationship resolutions worth keeping in 2027: one real talk a week with phones down, a daily thank you for something small, and fixing small problems early. Pick one together tonight.\n\nSend this to your partner and choose one.\n\n#relationshiptips #interracialcouples #newyear",
+   "cta": "Send. Pick one together",
+   "scenes": [
+    {
+     "spoken": "Three relationship resolutions worth keeping in twenty twenty-seven.",
+     "text": "3 resolutions worth keeping",
+     "prompt": "an interracial couple on a balcony at dusk with warm string lights, looking out at the city, hopeful, cinematic"
+    },
+    {
+     "spoken": "One. One real conversation a week, with phones down.",
+     "text": "1. One real talk a week",
+     "prompt": "a couple sitting across a kitchen table talking, two phones face down between them, warm light"
+    },
+    {
+     "spoken": "Two. Say thank you for something small, every day.",
+     "text": "2. A daily thank you",
+     "prompt": "a woman smiling as her partner hands her a mug of tea in the morning, soft window light"
+    },
+    {
+     "spoken": "Three. Fix small problems early, before they pile up.",
+     "text": "3. Fix small things early",
+     "prompt": "a couple on a sofa talking calmly and resolving something, relaxed, warm lamp light"
+    },
+    {
+     "spoken": "Send this to your partner, and pick one together.",
+     "text": "Send it. Pick one together",
+     "prompt": "a couple clinking glasses at a quiet New Year's Eve table with candles, warm light"
+    }
+   ]
+  },
+  "r25_nye_questions": {
+   "name": "New Year's Eve questions",
+   "caption": "Three questions to ask your partner this New Year's Eve: your favorite moment this year, one thing to try together next year, and how you can support each other more. Phones away, no rush.\n\nSend this to your partner before midnight.\n\n#newyearseve #interracialdating #couplesgoals",
+   "cta": "Send before midnight",
+   "scenes": [
+    {
+     "spoken": "Three questions to ask your partner this New Year's Eve.",
+     "text": "3 New Year's Eve questions",
+     "prompt": "an interracial couple at a candlelit dinner table on New Year's Eve, smiling, soft bokeh lights, cinematic"
+    },
+    {
+     "spoken": "One. What was your favorite moment with me this year?",
+     "text": "1. Favorite moment this year?",
+     "prompt": "a woman laughing while remembering something, her partner listening, warm candlelight"
+    },
+    {
+     "spoken": "Two. What's one thing you want us to try next year?",
+     "text": "2. Try one new thing",
+     "prompt": "a couple looking at a map and a notebook on a sofa, excited, warm light"
+    },
+    {
+     "spoken": "Three. What can I do to support you more?",
+     "text": "3. How can I support you?",
+     "prompt": "a man holding his partner's hands across the table, serious and kind, warm light"
+    },
+    {
+     "spoken": "Send this to your partner before midnight.",
+     "text": "Send before midnight",
+     "prompt": "a couple's hands holding champagne glasses near a window with city lights, warm light, no faces"
+    }
+   ]
+  },
+  "r26_two_families_holiday": {
+   "name": "Two families one holiday",
+   "caption": "Two families, one holiday week? Agree the plan together before you tell anyone, alternate years so nobody keeps winning, and protect one day just for the two of you.\n\nSend this to your partner before the next holiday.\n\n#interracialcouples #holidays #relationshiptips",
+   "cta": "Send before next holiday",
+   "scenes": [
+    {
+     "spoken": "Two families, one holiday. Split it like this.",
+     "text": "Two families, one holiday",
+     "prompt": "an interracial couple at a table with two calendars and a laptop, thoughtful and calm, warm evening light"
+    },
+    {
+     "spoken": "One. Agree on the plan together, before you tell anyone.",
+     "text": "1. Agree together first",
+     "prompt": "a couple shaking hands playfully over a plan on paper, laughing, warm light"
+    },
+    {
+     "spoken": "Two. Alternate years, so nobody keeps winning.",
+     "text": "2. Alternate years",
+     "prompt": "two different holiday dinner tables side by side, one family on each, warm light, split composition"
+    },
+    {
+     "spoken": "Three. Protect one day just for the two of you.",
+     "text": "3. One day for just us",
+     "prompt": "a couple in matching sweaters cuddled on a sofa with tea, soft window light, quiet"
+    },
+    {
+     "spoken": "Send this to your partner before the next holiday.",
+     "text": "Send before next holiday",
+     "prompt": "a woman sending a message on her phone, smiling, cozy living room, warm light"
+    }
+   ]
+  },
+  "r27_green_flags": {
+   "name": "Three green flags on a date",
+   "caption": "Three green flags on a date: they ask about your life and really listen, they respect a no without pushing, and they talk about their family with respect.\n\nSave this for your next date.\n\n#datingadvice #interracialdating #greenflags",
+   "cta": "Save for your next date",
+   "scenes": [
+    {
+     "spoken": "Three green flags to look for on a date.",
+     "text": "3 green flags on a date",
+     "prompt": "a stylish young Black man and a white woman on a first date at a candlelit restaurant, relaxed and smiling, cinematic"
+    },
+    {
+     "spoken": "One. They ask about your life, and they actually listen.",
+     "text": "1. They ask, and listen",
+     "prompt": "a man leaning in and listening closely to his date, warm light"
+    },
+    {
+     "spoken": "Two. They respect a no, without pushing.",
+     "text": "2. They respect a no",
+     "prompt": "a woman calmly saying no with a smile while her date nods easily, cafe light"
+    },
+    {
+     "spoken": "Three. They talk about their family with respect.",
+     "text": "3. They respect their family",
+     "prompt": "a man showing a family photo on his phone with a warm smile, his date interested, warm light"
+    },
+    {
+     "spoken": "Save this for your next date.",
+     "text": "Save for your next date",
+     "prompt": "a phone resting on a restaurant table next to two glasses, soft candle bokeh, no people"
+    }
+   ]
+  },
+  "r28_christmas": {
+   "name": "Christmas for two cultures",
+   "caption": "Merry Christmas to every couple blending two families and two cultures. Whatever you celebrate this season, start three traditions of your own: cook one dish from each family, open one small gift together on Christmas Eve, and call both families in the same day.\n\nSend this to your partner.\n\n#merrychristmas #interracialcouples #relationshiptips",
+   "cta": "Send to your partner",
+   "scenes": [
+    {
+     "spoken": "Blending two cultures at Christmas? Start three traditions of your own.",
+     "text": "Christmas for two cultures",
+     "prompt": "an interracial couple decorating a Christmas tree together in a warm living room with fairy lights, laughing, cinematic"
+    },
+    {
+     "spoken": "One. Cook one dish from each family, side by side.",
+     "text": "1. One dish from each family",
+     "prompt": "a Black woman and a white man cooking together in a festive kitchen, steam rising, Christmas lights in the window, warm light"
+    },
+    {
+     "spoken": "Two. Open one small gift together on Christmas Eve.",
+     "text": "2. One gift on Christmas Eve",
+     "prompt": "a couple exchanging a small wrapped gift by a lit Christmas tree at night, soft glow, cozy"
+    },
+    {
+     "spoken": "Three. Call both families in the same day, even if it's brief.",
+     "text": "3. Call both families",
+     "prompt": "a woman on a video call with her family on a laptop while her partner waves, Christmas decorations behind, warm light"
+    },
+    {
+     "spoken": "Merry Christmas. Send this to your partner.",
+     "text": "Merry Christmas. Send it",
+     "prompt": "an interracial couple sharing a hug in front of a glowing Christmas tree, warm light, tender, cinematic"
+    }
+   ]
   }
- }
+ },
+ "post_order": [
+  "r07_were_back",
+  "r28_christmas",
+  "r16_tell_parents",
+  "r18_rude_comment",
+  "r17_kind_phrases",
+  "r23_ask_us",
+  "r19_before_dinner",
+  "r03_how_was_your_day",
+  "r27_green_flags",
+  "r20_before_serious",
+  "r26_two_families_holiday",
+  "r10_date_three",
+  "r24_nye_resolutions",
+  "r25_nye_questions",
+  "r21_love_you_language",
+  "r05_first_dates",
+  "r22_cook_the_dish",
+  "r06_photo_mistakes",
+  "r04_meeting_families",
+  "r08_dont_say_fine",
+  "r09_meet_my_family",
+  "r11_red_flags_texting",
+  "r12_ask_dont_assume",
+  "r13_long_distance",
+  "r14_how_to_apologize",
+  "r15_free_dates"
+ ]
 }
