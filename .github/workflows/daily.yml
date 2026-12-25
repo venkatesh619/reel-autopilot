@@ -2,7 +2,8 @@ name: Make and post a reel
 
 on:
   schedule:
-    - cron: "20 14 * * *"      # 14:20 UTC = about 7:50 pm IST; the post lands a few minutes later
+    - cron: "40 11 * * *"
+    - cron: "40 23 * * *" # 14:20 UTC = about 7:50 pm IST; the post lands a few minutes later
   workflow_dispatch:
     inputs:
       dry_run:
