@@ -54,6 +54,58 @@
   {
    "id": "r15_free_dates",
    "status": "pending"
+  },
+  {
+   "id": "r16_tell_parents",
+   "status": "pending"
+  },
+  {
+   "id": "r17_kind_phrases",
+   "status": "pending"
+  },
+  {
+   "id": "r18_rude_comment",
+   "status": "pending"
+  },
+  {
+   "id": "r19_before_dinner",
+   "status": "pending"
+  },
+  {
+   "id": "r20_before_serious",
+   "status": "pending"
+  },
+  {
+   "id": "r21_love_you_language",
+   "status": "pending"
+  },
+  {
+   "id": "r22_cook_the_dish",
+   "status": "pending"
+  },
+  {
+   "id": "r23_ask_us",
+   "status": "pending"
+  },
+  {
+   "id": "r24_nye_resolutions",
+   "status": "pending"
+  },
+  {
+   "id": "r25_nye_questions",
+   "status": "pending"
+  },
+  {
+   "id": "r26_two_families_holiday",
+   "status": "pending"
+  },
+  {
+   "id": "r27_green_flags",
+   "status": "pending"
+  },
+  {
+   "id": "r28_christmas",
+   "status": "pending"
   }
  ]
 }
