@@ -852,34 +852,232 @@
      "prompt": "an interracial couple sharing a hug in front of a glowing Christmas tree, warm light, tender, cinematic"
     }
    ]
+  },
+  "r29_parents_dont_approve": {
+   "name": "Their parents don't approve",
+   "caption": "Their parents don't approve of your relationship? Stay calm and ask what worries them, don't make your partner choose or defend you, and keep showing up with patience.\n\nSend this to your partner so you face it together.\n\n#interracialcouples #meetingtheparents #relationshiptips",
+   "cta": "Send. Face it together",
+   "scenes": [
+    {
+     "spoken": "Their parents don't approve? Do these three things.",
+     "text": "Parents don't approve?",
+     "prompt": "a young interracial couple sitting close on a sofa, worried but together, soft evening light, cinematic"
+    },
+    {
+     "spoken": "One. Stay calm, and ask what worries them.",
+     "text": "1. Ask what worries them",
+     "prompt": "a young man listening patiently to an older woman across a living room, calm, warm light"
+    },
+    {
+     "spoken": "Two. Don't make your partner choose, or defend you.",
+     "text": "2. Don't make them choose",
+     "prompt": "a couple holding hands under a table at a family dinner, supporting each other quietly, warm light"
+    },
+    {
+     "spoken": "Three. Be patient, and keep showing up.",
+     "text": "3. Be patient. Keep showing up",
+     "prompt": "a man arriving at a front door with flowers for his partner's mother, nervous smile, warm dusk light"
+    },
+    {
+     "spoken": "Send this to your partner, so you face it together.",
+     "text": "Send. Face it together",
+     "prompt": "a couple on a balcony at sunset, side by side, quiet and hopeful"
+    }
+   ]
+  },
+  "r30_culture_fight": {
+   "name": "A fight about culture, not love",
+   "caption": "Fighting over something that feels cultural, not personal? Ask what it meant growing up, say what it means to you, and agree one new rule that fits both of you.\n\nSave this for the next time it happens.\n\n#interracialcouples #relationshiptips #communication",
+   "cta": "Save for next time",
+   "scenes": [
+    {
+     "spoken": "A fight that's really about culture, not love? Ask these three questions.",
+     "text": "A culture clash? Ask these",
+     "prompt": "an interracial couple in a quiet disagreement at a kitchen table, tense but listening, warm lamp light"
+    },
+    {
+     "spoken": "One. What did this mean in your family growing up?",
+     "text": "1. What it meant growing up",
+     "prompt": "a woman explaining something thoughtfully with her hands, her partner leaning in to listen, warm light"
+    },
+    {
+     "spoken": "Two. What does it mean to me, and why?",
+     "text": "2. What it means to me",
+     "prompt": "a man speaking honestly with his hand on his chest, his partner nodding, warm light"
+    },
+    {
+     "spoken": "Three. What's one new rule that works for both of us?",
+     "text": "3. One rule for both",
+     "prompt": "a couple writing something on a notepad together at the table, smiling again, warm light"
+    },
+    {
+     "spoken": "Save this for the next time it happens.",
+     "text": "Save for next time",
+     "prompt": "a phone resting on a kitchen table next to two mugs, morning light, no people"
+    }
+   ]
+  },
+  "r31_profile_lines": {
+   "name": "Dating profile lines",
+   "caption": "Three lines that make a dating profile stand out: something you're learning, a specific plan for a first date, and one thing you're looking for, said kindly.\n\nSave this before you edit your profile.\n\n#datingadvice #datingapps #interracialdating",
+   "cta": "Save before editing",
+   "scenes": [
+    {
+     "spoken": "Three lines that make a dating profile stand out.",
+     "text": "3 lines for your profile",
+     "prompt": "a stylish young woman looking at a dating app on her phone at a cafe, thoughtful, warm light"
+    },
+    {
+     "spoken": "One. Something you're learning right now.",
+     "text": "1. Something you're learning",
+     "prompt": "a man practicing guitar on a sofa, focused and relaxed, warm light"
+    },
+    {
+     "spoken": "Two. A specific first date you'd love, not just coffee.",
+     "text": "2. A specific first date",
+     "prompt": "a couple walking through a night market, laughing, colorful lights, cinematic"
+    },
+    {
+     "spoken": "Three. One thing you're looking for, said kindly.",
+     "text": "3. What you want, said kindly",
+     "prompt": "a woman typing a message on her phone with a warm smile, cafe light"
+    },
+    {
+     "spoken": "Save this before you edit your profile.",
+     "text": "Save before you edit",
+     "prompt": "a phone resting on a cafe table beside a coffee cup, soft bokeh, no people"
+    }
+   ]
+  },
+  "r32_hard_talk": {
+   "name": "Start a hard talk",
+   "caption": "Three ways to start a hard conversation without starting a fight: ask for a good time, begin with what you appreciate, and say how you feel instead of what they did wrong.\n\nSend this to your partner and keep it handy.\n\n#relationshiptips #communication #couples",
+   "cta": "Send to your partner",
+   "scenes": [
+    {
+     "spoken": "Three ways to start a hard talk without starting a fight.",
+     "text": "3 ways to start a talk",
+     "prompt": "a couple sitting on a sofa, one about to speak, the other listening, soft evening light, cinematic"
+    },
+    {
+     "spoken": "One. Ask for a good time. Is now okay, or tonight?",
+     "text": "1. Ask for a good time",
+     "prompt": "a woman gently touching her partner's arm and asking, warm light"
+    },
+    {
+     "spoken": "Two. Start with what you appreciate.",
+     "text": "2. Start with appreciation",
+     "prompt": "a man smiling warmly as he speaks to his partner, kind, warm light"
+    },
+    {
+     "spoken": "Three. Say how you feel, not what they did wrong.",
+     "text": "3. Say how you feel",
+     "prompt": "a woman speaking calmly with open hands, her partner listening, warm light"
+    },
+    {
+     "spoken": "Send this to your partner, and keep it handy.",
+     "text": "Send it. Keep it handy",
+     "prompt": "a couple hugging after a conversation, relieved, soft window light"
+    }
+   ]
+  },
+  "r33_meet_friends": {
+   "name": "Introduce your partner to friends",
+   "caption": "Introducing your partner to your friends? Tell them a little about everyone beforehand, pick an easy setting, and check in with your partner halfway through.\n\nSend this to your partner before the next get-together.\n\n#interracialdating #relationshiptips #datingadvice",
+   "cta": "Send before the get-together",
+   "scenes": [
+    {
+     "spoken": "Introducing your partner to your friends? Do this first.",
+     "text": "Introducing your partner?",
+     "prompt": "an interracial couple walking into a bright restaurant, her friends waving from a table, warm light, cinematic"
+    },
+    {
+     "spoken": "One. Tell your partner a little about everyone beforehand.",
+     "text": "1. Brief them beforehand",
+     "prompt": "a woman showing her partner photos of her friends on her phone, laughing, warm light"
+    },
+    {
+     "spoken": "Two. Pick an easy setting, like dinner or a game night.",
+     "text": "2. Pick an easy setting",
+     "prompt": "a group of friends playing a board game around a table, warm lamp light, laughing"
+    },
+    {
+     "spoken": "Three. Check in with your partner halfway through.",
+     "text": "3. Check in halfway",
+     "prompt": "a couple sharing a quick private smile across a lively table, warm light"
+    },
+    {
+     "spoken": "Send this to your partner before the get-together.",
+     "text": "Send before the get-together",
+     "prompt": "a man sending a message on his phone while smiling, cozy living room, warm light"
+    }
+   ]
+  },
+  "r34_feel_seen": {
+   "name": "Make your partner feel seen",
+   "caption": "Three small things that make a partner feel seen: remember the little details, ask about their day and follow up, and say thank you for what they already do.\n\nSend this to your partner today.\n\n#relationshiptips #couplesgoals #interracialcouples",
+   "cta": "Send to your partner today",
+   "scenes": [
+    {
+     "spoken": "Three small things that make your partner feel truly seen.",
+     "text": "3 ways to feel seen",
+     "prompt": "an interracial couple on a sofa, one gently looking at the other with real attention, warm light, cinematic"
+    },
+    {
+     "spoken": "One. Remember the little details, like their coffee order.",
+     "text": "1. Remember the little details",
+     "prompt": "a man handing his partner a favorite coffee with a smile, morning light"
+    },
+    {
+     "spoken": "Two. Ask about their day, then ask a follow-up.",
+     "text": "2. Ask. Then follow up",
+     "prompt": "a woman listening with full attention while her partner talks about their day, warm light"
+    },
+    {
+     "spoken": "Three. Say thank you for what they already do.",
+     "text": "3. Thank them for the basics",
+     "prompt": "a man quietly thanking his partner while she cooks, tender moment, warm kitchen light"
+    },
+    {
+     "spoken": "Send this to your partner today.",
+     "text": "Send it today",
+     "prompt": "a woman sending a heart message on her phone and smiling, soft window light"
+    }
+   ]
   }
  },
  "post_order": [
   "r07_were_back",
-  "r28_christmas",
+  "r03_how_was_your_day",
+  "r05_first_dates",
+  "r06_photo_mistakes",
+  "r04_meeting_families",
   "r16_tell_parents",
   "r18_rude_comment",
   "r17_kind_phrases",
   "r23_ask_us",
   "r19_before_dinner",
-  "r03_how_was_your_day",
   "r27_green_flags",
+  "r24_nye_resolutions",
+  "r25_nye_questions",
   "r20_before_serious",
   "r26_two_families_holiday",
   "r10_date_three",
-  "r24_nye_resolutions",
-  "r25_nye_questions",
+  "r29_parents_dont_approve",
   "r21_love_you_language",
-  "r05_first_dates",
+  "r30_culture_fight",
   "r22_cook_the_dish",
-  "r06_photo_mistakes",
-  "r04_meeting_families",
+  "r31_profile_lines",
+  "r32_hard_talk",
+  "r33_meet_friends",
+  "r34_feel_seen",
   "r08_dont_say_fine",
   "r09_meet_my_family",
   "r11_red_flags_texting",
   "r12_ask_dont_assume",
   "r13_long_distance",
   "r14_how_to_apologize",
-  "r15_free_dates"
+  "r15_free_dates",
+  "r28_christmas"
  ]
 }
