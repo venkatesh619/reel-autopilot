@@ -9,7 +9,10 @@
   },
   {
    "id": "r03_how_was_your_day",
-   "status": "pending"
+   "status": "posted",
+   "posted_at": "2026-12-26T05:47:46Z",
+   "media_id": "17925420576550506",
+   "permalink": "https://www.instagram.com/reel/DhZonQlhPfG/"
   },
   {
    "id": "r05_first_dates",
@@ -105,6 +108,30 @@
   },
   {
    "id": "r28_christmas",
+   "status": "pending"
+  },
+  {
+   "id": "r29_parents_dont_approve",
+   "status": "pending"
+  },
+  {
+   "id": "r30_culture_fight",
+   "status": "pending"
+  },
+  {
+   "id": "r31_profile_lines",
+   "status": "pending"
+  },
+  {
+   "id": "r32_hard_talk",
+   "status": "pending"
+  },
+  {
+   "id": "r33_meet_friends",
+   "status": "pending"
+  },
+  {
+   "id": "r34_feel_seen",
    "status": "pending"
   }
  ]
