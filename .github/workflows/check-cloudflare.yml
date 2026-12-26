@@ -1,0 +1,25 @@
+name: Check Cloudflare
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Try one tiny picture
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, requests
+          a = os.environ.get("CF_ACCOUNT_ID", "").strip()
+          t = os.environ.get("CF_API_TOKEN", "").strip()
+          print("Account id starts with", a[:4], "and ends with", a[-4:], "- length", len(a))
+          print("Token length", len(t))
+          url = "https://api.cloudflare.com/client/v4/accounts/" + a + "/ai/run/@cf/black-forest-labs/flux-1-schnell"
+          r = requests.post(url, headers={"Authorization": "Bearer " + t}, json={"prompt": "a red apple on a table", "steps": 1}, timeout=120)
+          print("Answer code:", r.status_code)
+          print("Picture made. Cloudflare works." if r.status_code == 200 else r.text[:300])
+          PY
